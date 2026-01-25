@@ -181,7 +181,8 @@ Potential additions (feel free to implement):
 
 Feel free to fork, modify, and enhance this learning assistant for your needs!
 
-### License
+## License
+
 [![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) This project is open source and intended for educational use.
 
 
