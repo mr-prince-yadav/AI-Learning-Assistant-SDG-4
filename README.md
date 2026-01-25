@@ -194,7 +194,7 @@ I am Prince Yadav, a Aspiring Data Analyst!
 
 <p align="left">
   <strong>📧 Email:</strong> py63535@gmail.com <br>
-  <strong>🔗 LinkedIn:</strong> <a href="www.linkedin.com/in/mr-prince-yadav">linkedin.com/in/yourprofile</a>
+  <strong>🔗 LinkedIn:</strong> <a href="www.linkedin.com/in/mr-prince-yadav">linkedin.com/in/mr-prince-yadav</a>
 </p>
 <br>
 ⭐ If you find this repository helpful, please consider giving it a star! <br>
