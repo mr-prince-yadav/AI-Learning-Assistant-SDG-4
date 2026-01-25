@@ -179,7 +179,8 @@ Potential additions (feel free to implement):
 
 ## 📝 License
 
-This project is open source and available for educational purposes.
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE) This project is open source and intended for educational use.
+
 
 ## 🤝 Contributing
 
@@ -187,4 +188,16 @@ Feel free to fork, modify, and enhance this learning assistant for your needs!
 
 ---
 
-**Built with ❤️ using Streamlit and Google Gemini AI**
+## 👤 About the Author
+I am Prince Yadav, a Aspiring Data Analyst!
+<br><br>Connect with Me
+
+<p align="left">
+  <strong>📧 Email:</strong> py63535@gmail.com <br>
+  <strong>🔗 LinkedIn:</strong> <a href="www.linkedin.com/in/mr-prince-yadav">linkedin.com/in/yourprofile</a>
+</p>
+<br>
+⭐ If you find this repository helpful, please consider giving it a star! <br>
+
+---
+
